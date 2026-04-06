@@ -1,0 +1,297 @@
+<h1>Form Creation</h1>
+<div id="bill"></div>
+    <form action="">
+        <label for="">Name</label>
+        <input type="text" id="myName">
+        <div id="nameOutError"></div>
+        <div id="nameOut"></div>
+        <button id="displayName">Display Name</button><br><br>
+
+        <label for="">Phone</label>
+        <input type="num" id="myNum">
+        <div id="numOutError"></div>
+        <div id="numOut"></div>
+        <button id="displayNum">Display Number</button><br><br>
+
+        <label for="">Password</label>
+        <input type="password" id="myPass">
+        <div id="passOutError"></div>
+        <div id="passOut"></div>
+        <button id="displayPass">Display Password</button><br><br>
+
+
+        <label for="">Address</label>
+        <input type="address" id="myAdd">
+        <div id="addOutError"></div>
+        <div id="addOut"></div>
+        <button id="displayAdd">Display Address</button><br><br>
+
+
+        <label for="">Username</label>
+        <input type="text" id="myUser">
+        <div id="userOutError"></div>
+        <div id="userOut"></div>
+        <button id="displayUser">Display User</button><br><br>
+
+
+        <label for="">Email</label>
+        <input type="email" id="myEmail">
+        <div id="emailOutError"></div>
+        <div id="emailOut"></div>
+        <button id="displayEmail">Display Email</button><br><br>
+
+
+        <label for="">Message</label>
+        <input type="text" id="myMess">
+        <div id="messOutError"></div>
+        <div id="messOut"></div>
+        <button id="displayMess">Display Message</button><br><br>
+
+
+        <label for="">Nationality</label>
+        <input type="text" id="myNat">
+        <div id="natOutError"></div>
+        <div id="natOut"></div>
+        <button id="displayNat">Display Nationality</button><br><br>
+    </form>
+    <script>
+
+// let utilBill = (amount) => {
+//     let token = amount / 100;
+//     return "Your bill is " + bill;
+// }
+// let n = utilBill(500);
+// console.log(n);
+
+function utilityBill(amount){
+    let bill = amount / 100;
+    let getBill = document.getElementById("bill");
+    getBill.innerHTML = "New Bill: " + bill;
+}
+
+
+
+
+const showNameBtn = document.getElementById("displayName");
+showNameBtn.addEventListener("click", 
+    function(e){
+    e.preventDefault();
+    // alert("Button has been clicked");
+    // console.log("Button has been clicked");
+    const inpName = document.getElementById("myName");
+    let inputNameVal = inpName.value;
+    let outputError = "";
+    let output = "";
+    if(inputNameVal === ""){
+        console.log("Please enter a value!");
+        inpName.style.border = "1px solid red";
+        const outputError = document.getElementById("nameOutError");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = "";
+    }else{
+        inpName.style.border = "1px solid green";
+        console.log("Correct guy.....");
+        output = document.getElementById("nameOut");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = inputNameVal;
+        outputError.innerHTML = "";
+    }
+    console.log(inputNameVal);
+    
+})
+
+
+const showNumBtn = document.getElementById("displayNum");
+showNumBtn.addEventListener("click", 
+    function(e){
+    e.preventDefault();
+    // alert("Button has been clicked");
+    // console.log("Button has been clicked");
+    const inpNum = document.getElementById("myNum");
+    let inputNumVal = inpNum.value;
+    let outputError = "";
+    let output = "";
+    if(inputNumVal === ""){
+        console.log("Please enter a value!");
+        inpNum.style.border = "1px solid red";
+        const outputError = document.getElementById("numOutError");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = "";
+    }else{
+        inpNum.style.border = "1px solid green";
+        console.log("Correct guy.....");
+        output = document.getElementById("numOut");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = inputNumVal;
+        outputError.innerHTML = "";
+    }
+    console.log(inputNumVal);
+    
+})
+
+const showPassBtn = document.getElementById("displayPass");
+showPassBtn.addEventListener("click", 
+    function(e){
+    e.preventDefault();
+    // alert("Button has been clicked");
+    // console.log("Button has been clicked");
+    const inpPass = document.getElementById("myPass");
+    let inputPassVal = inpPass.value;
+    let outputError = "";
+    let output = "";
+    if(inputPassVal === ""){
+        console.log("Please enter a value!");
+        inpPass.style.border = "1px solid red";
+        const outputError = document.getElementById("passOutError");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = "";
+    }else{
+        inpPass.style.border = "1px solid green";
+        console.log("Correct guy.....");
+        output = document.getElementById("passOut");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = inputPassVal;
+        outputError.innerHTML = "";
+    }
+    console.log(inputPassVal);
+    
+
+})
+const showAddBtn = document.getElementById("displayAdd");
+showAddBtn.addEventListener("click", 
+    function(e){
+    e.preventDefault();
+    // alert("Button has been clicked");
+    // console.log("Button has been clicked");
+    const inpAdd = document.getElementById("myAdd");
+    let inputAddVal = inpAdd.value;
+    let outputError = "";
+    let output = "";
+    if(inputAddVal === ""){
+        console.log("Please enter a value!");
+        inpAdd.style.border = "1px solid red";
+        const outputError = document.getElementById("addOutError");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = "";
+    }else{
+        inpAdd.style.border = "1px solid green";
+        console.log("Correct guy.....");
+        output = document.getElementById("addOut");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = inputAddVal;
+        outputError.innerHTML = "";
+    }
+    console.log(inputAddVal);
+    
+})
+const showUserBtn = document.getElementById("displayUser");
+showUserBtn.addEventListener("click", 
+    function(e){
+    e.preventDefault();
+    // alert("Button has been clicked");
+    // console.log("Button has been clicked");
+    const inpUser = document.getElementById("myUser");
+    let inputUserVal = inpUser.value;
+    let outputError = "";
+    let output = "";
+    if(inputUserVal === ""){
+        console.log("Please enter a value!");
+        inpUser.style.border = "1px solid red";
+        const outputError = document.getElementById("userOutError");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = "";
+    }else{
+        inpUser.style.border = "1px solid green";
+        console.log("Correct guy.....");
+        output = document.getElementById("userOut");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = inputUserVal;
+        outputError.innerHTML = "";
+    }
+    console.log(inputUserVal);
+    
+})
+const showEmailBtn = document.getElementById("displayEmail");
+showEmailBtn.addEventListener("click", 
+    function(e){
+    e.preventDefault();
+    // alert("Button has been clicked");
+    // console.log("Button has been clicked");
+    const inpEmail = document.getElementById("myEmail");
+    let inputEmailVal = inpEmail.value;
+    let outputError = "";
+    let output = "";
+    if(inputEmailVal === ""){
+        console.log("Please enter a value!");
+        inpEmail.style.border = "1px solid red";
+        const outputError = document.getElementById("emailOutError");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = "";
+    }else{
+        inpEmail.style.border = "1px solid green";
+        console.log("Correct guy.....");
+        output = document.getElementById("emailOut");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = inputEmailVal;
+        outputError.innerHTML = "";
+    }
+    console.log(inputEmailVal);
+    
+})
+const showMessBtn = document.getElementById("displayMess");
+showMessBtn.addEventListener("click", 
+    function(e){
+    e.preventDefault();
+    // alert("Button has been clicked");
+    // console.log("Button has been clicked");
+    const inpMess = document.getElementById("myMess");
+    let inputMessVal = inpMess.value;
+    let outputError = "";
+    let output = "";
+    if(inputMessVal === ""){
+        console.log("Please enter a value!");
+        inpMess.style.border = "1px solid red";
+        const outputError = document.getElementById("messOutError");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = "";
+    }else{
+        inpMess.style.border = "1px solid green";
+        console.log("Correct guy.....");
+        output = document.getElementById("messOut");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = inputMessVal;
+        outputError.innerHTML = "";
+    }
+    console.log(inputMessVal);
+    
+})
+const showNatBtn = document.getElementById("displayNat");
+showNatBtn.addEventListener("click", 
+    function(e){
+    e.preventDefault();
+    // alert("Button has been clicked");
+    // console.log("Button has been clicked");
+    const inpNat = document.getElementById("myNat");
+    let inputNatVal = inpNat.value;
+    let outputError = "";
+    let output = "";
+    if(inputNatVal === ""){
+        console.log("Please enter a value!");
+        inpNat.style.border = "1px solid red";
+        const outputError = document.getElementById("natOutError");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = "";
+    }else{
+        inpNat.style.border = "1px solid green";
+        console.log("Correct guy.....");
+        output = document.getElementById("natOut");
+        outputError.innerHTML = "Please enter a value!";
+        output.innerHTML = inputNatVal;
+        outputError.innerHTML = "";
+    }
+    console.log(inputNatVal);
+    
+})
+
+utilityBill(50000);
+    </script>
